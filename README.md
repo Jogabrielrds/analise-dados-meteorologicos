@@ -1,1 +1,1 @@
-# analise-dados-meteorologicos
+Análise exploratória e estatística de dados meteorológicos em Python (Google Colab), reunindo mais de 62 mil registros em 15 países a partir de estacoes.csv e leituras.csv. Inclui limpeza e validação de dados, agregações por país e faixa de latitude, gráficos (boxplot de temperatura e histograma de velocidade do vento), insights operacionais e relatório completo em PDF.
